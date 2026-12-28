@@ -58,6 +58,8 @@ Diagnose NAT type, CGNAT, and path problems — the usual suspects when port for
 - **[Bieringer CGN Test Page](https://ip.bieringer.net/cgn-test.html)** — Technical client-side test that analyzes source-port reuse and distribution in JavaScript to infer Carrier-Grade NAT, with no data uploaded. For advanced users.
 - **[cgnat.admon.me](https://cgnat.admon.me/)** — One-click CGNAT check that auto-detects your public IPs and tests standard ports, plus a step-by-step wizard separating firewall blocks from ISP restrictions.
 
+- **[VPNSmith WireGuard Port Checker](https://www.vpnsmith.com/en/tools/wireguard-port-checker)** - Compares router WAN and public IPv4 addresses for CGNAT, generates firewall rules, and explains how to verify WireGuard connectivity from an external client.
+
 ---
 
 ## DNS Tools
