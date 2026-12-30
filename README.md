@@ -64,6 +64,8 @@ Diagnose NAT type, CGNAT, and path problems — the usual suspects when port for
 
 Look up DNS records, check propagation worldwide, and debug DDNS / home-server domain pointing.
 
+- **[AnonymFlow DNS Leak Test](https://www.anonymflow.com/en/tools/dns-leak-test)**: Checks which DNS resolvers answer browser requests, useful for checking a VPN connection.
+
 - **[17NAS DNS Check](https://17nas.com/dns-check.php)** — Looks up A, AAAA, and CNAME records and compares them against your current public IP — purpose-built for debugging DDNS and home-server/NAS domain pointing.
 - ⭐ **[nslookup.io](https://www.nslookup.io/)** — A clean web replacement for dig/nslookup: query any record type (A, AAAA, MX, TXT, NS, CAA, SOA, SRV) without caching, with resolver choice.
 - **[digga](https://digga.dev/dns)** — Free DNS, RDAP, and WHOIS research in one search; resolves live through Cloudflare/Google/Alibaba DNS-over-HTTPS. Open source (AGPL-3.0) with a Chrome extension.
